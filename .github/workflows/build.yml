@@ -21,7 +21,7 @@ jobs:
           echo "android.useAndroidX=true" > gradle.properties
           cat > settings.gradle.kts <<'EOF'
           pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
-          dependencyResolutionManagement { repositories { google(); mavenCentral() } }
+                    dependencyResolutionManagement { repositories { google(); maven("https://maven-central.storage-download.googleapis.com/maven2/"); mavenCentral() } }
           rootProject.name = "MonitorServis"
           EOF
           cat > build.gradle.kts <<'EOF'
